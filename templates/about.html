@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}About | Driver Safety Portal{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="about-hero">
+    <h1>About This Project</h1>
+    <p>AI Solution for Preventing Road Accidents</p>
+</div>
+
+<!-- SECTION 1 — LEFT TEXT | RIGHT IMAGE -->
+<section class="about-section">
+    <div class="about-text">
+        <h2>What This System Does</h2>
+        <p>
+            Our Driver Drowsiness Detection System is an advanced AI-powered safety solution 
+            that monitors eye blinking, yawning, mobile usage and distraction in real-time 
+            using <b>MediaPipe</b>, <b>Deep Learning</b> and <b>YOLO</b>.
+        </p>
+    </div>
+
+    <div class="about-image">
+        <img src="/static/contact.jpg" alt="AI Safety">
+    </div>
+</section>
+
+
+<!-- HOW IT WORKS SECTION -->
+<section class="how-section">
+    <h2 class="how-title">How It Works</h2>
+
+    <div class="how-grid">
+
+        <div class="how-card">
+            <h3>1. Eye Tracking</h3>
+            <p>Tracks blinking using advanced EAR calculations.</p>
+        </div>
+
+        <div class="how-card">
+            <h3>2. Drowsiness</h3>
+            <p>Detects long eye closure and yawning using AI + MediaPipe.</p>
+        </div>
+
+        <div class="how-card">
+            <h3>3. Alerts</h3>
+            <p>Instant audio alerts to prevent possible road accidents.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT SECTION 2 (LEFT IMAGE – RIGHT TEXT) -->
+<section class="about-section">
+    <div class="about-image">
+        <img src="/static/about.jpg" alt="AI Road Safety Image">
+    </div>
+
+    <div class="about-text">
+        <h2>Why It Matters</h2>
+        <p>
+            Road accidents caused by driver fatigue, distraction, and careless behavior 
+            are increasing every year. Our AI-powered system helps avoid these incidents 
+            by providing real-time monitoring and alerting drivers before accidents happen.
+        </p>
+    </div>
+</section>
+
+
+
+
+{% endblock %}

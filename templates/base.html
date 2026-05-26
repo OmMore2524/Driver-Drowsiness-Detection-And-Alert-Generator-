@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}DriveSmart{% endblock %}</title>
+
+    <link rel="icon" href="/static/logo.jpg">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="/static/logo.jpg">
+        <span>DriveSmart</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/live">Live Detection</a>
+        <a href="/contact">Contact</a>
+    </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="content">
+    {% block content %}{% endblock %}
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Driver Safety Portal | All Rights Reserved
+</footer>
+
+</body>
+</html>

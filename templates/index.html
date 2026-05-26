@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% block title %}Driver Safety Portal{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<div class="hero-container">
+    <div class="hero-content">
+        <h1 class="hero-title">AI-Powered Driver Monitoring System</h1>
+
+        <p class="hero-subtext">
+            Real-time detection of drowsiness, distraction, yawning & mobile usage
+            to prevent road accidents with advanced AI.
+        </p>
+
+        <a href="/live" class="hero-btn">Start Live Detection</a>
+    </div>
+</div>
+
+
+<!-- FULL-WIDTH STATS SECTION -->
+<div class="stats-wrapper">
+    <div class="stats-section">
+        <div class="stat-card">
+            <h2>2,350+</h2>
+            <p>Drivers Detected</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>98.7%</h2>
+            <p>System Accuracy</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>150+</h2>
+            <p>Daily Alerts</p>
+        </div>
+    </div>
+</div>
+
+
+<!-- KEY FEATURES SECTION -->
+<div class="features-section">
+    <div class="feature-card">
+        <h3>Real-Time EAR Tracking</h3>
+        <p>AI-based monitoring of eye blinking patterns using EAR.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Yawning Detection</h3>
+        <p>Identifies yawning using MAR-based lip and mouth analysis.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Mobile Usage Alert</h3>
+        <p>YOLO model detects phone usage instantly with high accuracy.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Head Tilt Detection</h3>
+        <p>Alerts when the driver tilts their head indicating distraction.</p>
+    </div>
+</div>
+
+
+{% endblock %}

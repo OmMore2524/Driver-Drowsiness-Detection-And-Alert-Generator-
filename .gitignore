@@ -1,0 +1,7 @@
+venv/
+venv_mac/
+venv_mac_12/
+__pycache__/
+*.log
+*.pyc
+.DS_Store
